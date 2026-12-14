@@ -109,3 +109,16 @@ FROM DUAL;
 SELECT PRIVILEGE
 FROM USER_SYS_PRIVS
 ORDER BY PRIVILEGE;
+
+# Comandos git
+|Comando	|Responsabilidad|
+| --- | --- |
+|git status	|Consultar el estado
+|git add	|Preparar cambios
+|git diff --cached	|Revisar cambios preparados
+|git commit	|Crear una versión local
+|git push	|Publicar commits
+|git pull	|Obtener cambios remotos
+|git log	|Consultar el historial
+
+## Cracion de las tablas

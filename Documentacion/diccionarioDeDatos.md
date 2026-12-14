@@ -20,7 +20,7 @@
 
 ## Modelo logico
 |Entidad |Atributos principales|
-| --- | --- | --- |
+| --- | --- |
 |PLAYER |player_id, username|
 |GOAL_TEMPLATE |goal_template_id, owner_player_id, name, unit, default_target, is_active, created_at, deactivated_at|
 |DAILY_GOAL |daily_goal_id, player_id, goal_template_id, goal_date, target_value, unit, status, completed_at, closed_at|
