@@ -122,3 +122,6 @@ ORDER BY PRIVILEGE;
 |git log	|Consultar el historial
 
 ## Cracion de las tablas
+sql/ddlTablas.sql
+
+## pruebas de reglas en base de datos

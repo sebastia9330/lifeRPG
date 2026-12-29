@@ -8,3 +8,14 @@
 6. El usuario tiene control sobre sus objetivos.
 7. Una recompensa no puede duplicarse por reintentos del sistema.
 
+# Tabla formal de transiciones
+|Estado actual|	Evento / condición|	Estado nuevo|
+| --- | --- | --- |
+|PENDING	|Actividad inferior a meta	|IN_PROGRESS|
+|PENDING	|Primera actividad alcanza meta	|COMPLETED|
+|PENDING	|Cierre sin actividad	|FAILED|
+|IN_PROGRESS	|Alcanza meta	|COMPLETED|
+|IN_PROGRESS	|Cierre con progreso insuficiente	|PARTIAL|
+|COMPLETED	|Actividad adicional	|COMPLETED|
+|PARTIAL	|Estado cerrado	|PARTIAL|
+|FAILED	|Estado cerrado	|FAILED|

@@ -35,3 +35,10 @@
 5. Las cantidades registradas deberán ser positivas.
 6. Las recompensas base y adicionales no podrán duplicarse para una misma misión.
 7. Los estados de las misiones deberán respetar sus reglas de transición.
+
+## Estados de las misiones
+- PENDING: todavía no comienza el día o no se ha registrado actividad.
+- IN_PROGRESS: tiene actividad, pero no alcanza la meta.
+- COMPLETED: alcanzó la meta.
+- PARTIAL: terminó el día con progreso mayor que cero, pero insuficiente.
+- FAILED: terminó el día sin ninguna actividad.
